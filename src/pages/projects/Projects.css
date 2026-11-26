@@ -69,8 +69,11 @@
 
 .repo-cards-div-main {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
-  gap: 1rem 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(390px, 1fr));
+  gap: 1.2rem;
+  max-width: 1180px;
+  margin-left: auto;
+  margin-right: auto;
   margin-top: 60px;
 }
 

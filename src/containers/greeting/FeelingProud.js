@@ -6,7 +6,7 @@ class FeelingProud extends Component {
       <img
         className="home-hero-image"
         src={require("../../assests/images/home_04.webp")}
-        alt="Robotics and intelligent engineering systems"
+        alt="Battery digital twin and electro-thermal research illustration"
       />
     );
   }

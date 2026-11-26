@@ -25,7 +25,7 @@ class SkillSection extends Component {
       <div>
         {skills.data.map((skill) => {
           return (
-            <div className="skills-main-div">
+            <div className="skills-main-div" key={skill.title}>
               <Fade left duration={2000}>
                 <div className="skills-image-div">
                   <GetSkillSvg fileName={skill.fileName} theme={theme} />
@@ -34,26 +34,43 @@ class SkillSection extends Component {
 
               <div className="skills-text-div">
                 <Fade right duration={1000}>
-                  <h1 className="skills-heading" style={{ color: theme.text }}>
-                    {skill.title}
-                  </h1>
+                  <div>
+                    {skill.category ? (
+                      <p className="skills-category">{skill.category}</p>
+                    ) : null}
+                    <h1
+                      className="skills-heading"
+                      style={{ color: theme.text }}
+                    >
+                      {skill.title}
+                    </h1>
+                    {skill.summary ? (
+                      <p
+                        className="skills-summary"
+                        style={{ color: theme.secondaryText }}
+                      >
+                        {skill.summary}
+                      </p>
+                    ) : null}
+                  </div>
                 </Fade>
                 <Fade right duration={1500}>
                   <SoftwareSkill logos={skill.softwareSkills} />
                 </Fade>
                 <Fade right duration={2000}>
-                  <div className="skills-copy-list">
-                    {skill.skills.map((skillSentence) => {
+                  <ul className="skills-copy-list">
+                    {skill.skills.map((skillSentence, index) => {
                       return (
-                        <p
+                        <li
+                          key={`${skill.title}-${index}`}
                           className="subTitle skills-text"
                           style={{ color: theme.secondaryText }}
                         >
                           {skillSentence}
-                        </p>
+                        </li>
                       );
                     })}
-                  </div>
+                  </ul>
                 </Fade>
               </div>
             </div>

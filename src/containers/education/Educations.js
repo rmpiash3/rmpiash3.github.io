@@ -12,13 +12,16 @@ class Educations extends Component {
         <div className="educations-header-div">
           <Fade bottom duration={2000} distance="20px">
             <h1 className="educations-header" style={{ color: theme.text }}>
-              Degrees Received
+              Academic Pathway
             </h1>
+            <p className="educations-subheader" style={{ color: theme.text }}>
+              A practical engineering foundation, now sharpened toward battery digital twin research and doctoral study.
+            </p>
           </Fade>
         </div>
         <div className="educations-body-div">
           {degrees.degrees.map((degree) => {
-            return <DegreeCard degree={degree} theme={theme} />;
+            return <DegreeCard degree={degree} theme={theme} key={`${degree.title}-${degree.subtitle}`} />;
           })}
         </div>
       </div>

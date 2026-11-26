@@ -10,8 +10,16 @@ export default function Skills(props) {
       <div className="skills-header-div">
         <Fade bottom duration={2000} distance="20px">
           <h1 className="skills-header" style={{ color: theme.text }}>
-            Engineering Intelligence in Motion
+            Research Capabilities & Engineering Foundation
           </h1>
+          <p
+            className="skills-header-subtitle"
+            style={{ color: theme.secondaryText }}
+          >
+            A focused view of the modeling, estimation, AI-enabled systems,
+            design, simulation, and communication skills that support my
+            battery digital twin PhD direction.
+          </p>
         </Fade>
       </div>
       <SkillSection theme={theme} />

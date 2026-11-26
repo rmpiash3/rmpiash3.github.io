@@ -19,19 +19,23 @@ export default function socialMedia(props) {
       {socialMediaLinks.map((media) => {
         return (
           <a
+            key={media.name}
             href={media.link}
             className={`icon-button`}
             target="_blank"
             rel="noopener noreferrer"
+            aria-label={media.name}
+            title={media.name}
           >
             <IconWrapper {...media} {...props}>
               <i
+                aria-hidden="true"
                 className={`${media.fontAwesomePrefix || "fab"} ${
                   media.fontAwesomeIcon
                 }`}
               ></i>
             </IconWrapper>
-            {/* <span></span> */}
+            <span className="social-icon-label">{media.label || media.name}</span>
           </a>
         );
       })}

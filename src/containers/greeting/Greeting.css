@@ -49,20 +49,46 @@
 }
 
 .greeting-nickname {
-  font-size: 30px;
-  line-height: 0px;
-  font-family: "Google Sans Bold Italic";
+  max-width: 760px;
+  margin: -8px 0 18px;
+  color: #1f2933;
+  font-size: 28px;
+  line-height: 1.25;
+  font-family: "Google Sans Medium";
 }
 
 .greeting-text-p {
-  font-size: 38px;
-  line-height: 1.15;
+  font-size: 22px;
+  line-height: 1.55;
   margin-right: 40px;
   font-family: "Google Sans Medium";
   max-width: 780px;
-  text-align: justify;
-  text-align-last: left;
-  text-justify: inter-word;
+  text-align: left;
+}
+
+.greeting-eyebrow {
+  margin: 0 0 16px;
+  color: #0f766e;
+  font-family: "Google Sans Medium";
+  font-size: 15px;
+  letter-spacing: 0.02em;
+}
+
+.greeting-focus {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 22px 0 4px;
+}
+
+.greeting-focus span {
+  padding: 8px 12px;
+  border: 1px solid rgba(15, 118, 110, 0.2);
+  border-radius: 999px;
+  color: #334155;
+  background: rgba(240, 253, 250, 0.78);
+  font-family: "Google Sans Medium";
+  font-size: 13px;
 }
 
 .greeting-image-div > * {
@@ -107,6 +133,13 @@
     line-height: normal;
     text-align: center;
     text-align-last: center;
+  }
+  .greeting-eyebrow {
+    text-align: center;
+    line-height: 1.5;
+  }
+  .greeting-focus {
+    justify-content: center;
   }
   .greeting-main {
     display: block;

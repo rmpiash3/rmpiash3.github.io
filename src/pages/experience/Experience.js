@@ -1,6 +1,5 @@
 import React, { Component } from "react";
 import Header from "../../components/header/Header";
-import Footer from "../../components/footer/Footer";
 import TopButton from "../../components/topButton/TopButton";
 import ExperienceAccordion from "../../containers/experienceAccordion/ExperienceAccordion.js";
 import "./Experience.css";
@@ -145,6 +144,10 @@ import ExperienceImg from "./ExperienceImg";
 // };
 
 class Experience extends Component {
+  componentDidMount() {
+    document.title = "Experience | RIAD MAHAMUD PIASH";
+  }
+
   render() {
     const theme = this.props.theme;
     return (

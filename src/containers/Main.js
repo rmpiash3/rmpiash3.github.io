@@ -8,15 +8,14 @@ import Opensource from "../pages/opensource/Opensource";
 import Contact from "../pages/contact/ContactComponent";
 import Projects from "../pages/projects/Projects";
 import Publications from "../pages/publications/Publications";
+import Research from "../pages/research/Research";
 import Moments from "../pages/moments/Moments";
 import ICMMPE2026 from "../pages/moments/ICMMPE2026";
 import CatiaWorks from "../pages/catia/CatiaWorks";
+import AchievementsPage from "../pages/achievements/AchievementsPage";
 
 export default class Main extends Component {
   render() {
-    const theme = this.props.theme;
-    console.log(theme);
-
     return (
       <div>
         <HashRouter basename="/">
@@ -34,6 +33,12 @@ export default class Main extends Component {
               path="/skill"
               render={(props) => (
                 <Skill {...props} theme={this.props.theme} />
+              )}
+            />
+            <Route
+              path="/research"
+              render={(props) => (
+                <Research {...props} theme={this.props.theme} />
               )}
             />
             <Route
@@ -90,6 +95,12 @@ export default class Main extends Component {
               exact
               render={(props) => (
                 <Moments {...props} theme={this.props.theme} />
+              )}
+            />
+            <Route
+              path="/achievements"
+              render={(props) => (
+                <AchievementsPage {...props} theme={this.props.theme} />
               )}
             />
           </Switch>

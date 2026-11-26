@@ -10,6 +10,10 @@ import "./Projects.css";
 import ProjectsImg from "./ProjectsImg";
 
 class Projects extends Component {
+  componentDidMount() {
+    document.title = "Projects | RIAD MAHAMUD PIASH";
+  }
+
   render() {
     const theme = this.props.theme;
     return (
@@ -41,12 +45,12 @@ class Projects extends Component {
         <div className="repo-cards-div-pad">
           <div className="repo-cards-div-main">
             {ProjectsData.data.map((repo) => {
-              return <GithubRepoCard repo={repo} theme={theme} />;
+              return <GithubRepoCard key={repo.id} repo={repo} theme={theme} />;
             })}
           </div>
         </div>
         <Button
-          text={"More Projects"}
+          text={"View GitHub Profile"}
           className="project-button"
           href="https://github.com/rmpiash3"
           newTab={true}

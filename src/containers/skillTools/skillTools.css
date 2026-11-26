@@ -48,13 +48,17 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-width: 54px;
+    flex: 0 0 auto;
+    min-width: max-content;
     padding: 5px 10px;
     border-radius: 999px;
-    color: #ffffff;
-    background: linear-gradient(135deg, #dc2626, #f97316 52%, #14b8a6);
+    color: #0f766e;
+    background: #ccfbf1;
     font-family: "Google Sans Medium";
     font-size: 14px;
+    line-height: 1.2;
+    text-align: center;
+    white-space: nowrap;
     box-shadow: 0 8px 18px rgba(220, 38, 38, 0.16);
 }
 .tool-bars{
@@ -168,13 +172,17 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-width: 52px;
-    padding: 6px 10px;
+    flex: 0 0 auto;
+    min-width: max-content;
+    padding: 7px 12px;
     border-radius: 999px;
     color: #0f766e;
     background: rgba(204, 251, 241, 0.8);
     font-family: "Google Sans Medium";
-    font-size: 14px;
+    font-size: 13px;
+    line-height: 1.2;
+    text-align: center;
+    white-space: nowrap;
 }
 
 .tool-work-links {

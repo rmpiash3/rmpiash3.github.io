@@ -35,6 +35,15 @@
   justify-content: center;
 }
 
+.education-eyebrow {
+  margin: 0 0 12px;
+  color: #0f766e;
+  font-family: "Google Sans Medium";
+  font-size: 14px;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
 .heading-img-div > * {
   max-width: min(100%, 520px);
   height: auto;
@@ -50,9 +59,30 @@
 }
 
 .heading-sub-text {
-  font-size: 30px;
+  width: min(100%, 680px);
+  font-size: 24px;
   font-family: "Google Sans Regular";
   text-align: center;
+  line-height: 1.45;
+  opacity: 0.82;
+}
+
+.education-quick-stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 18px 0 10px;
+}
+
+.education-quick-stats span {
+  border: 1px solid rgba(15, 118, 110, 0.18);
+  border-radius: 8px;
+  padding: 9px 12px;
+  background: rgba(240, 253, 250, 0.78);
+  color: #0f766e;
+  font-family: "Google Sans Medium";
+  font-size: 14px;
 }
 
 @media (max-width: 1380px) {
@@ -61,7 +91,7 @@
     margin-top: 80px;
   }
   .heading-sub-text {
-    font-size: 25px;
+    font-size: 21px;
   }
 }
 
@@ -72,7 +102,7 @@
   }
 
   .heading-sub-text {
-    font-size: 20px;
+    font-size: 17px;
   }
 
   .heading-div {
@@ -83,5 +113,9 @@
 
   .heading-img-div > * {
     max-width: 86%;
+  }
+
+  .education-quick-stats span {
+    font-size: 13px;
   }
 }

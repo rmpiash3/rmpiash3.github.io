@@ -1,142 +1,82 @@
 import React, { Component } from "react";
 import "./Header.css";
-import { Fade } from "react-reveal";
 import { NavLink, Link } from "react-router-dom";
 import { greeting, settings } from "../../portfolio.js";
 
-const onMouseEnter = (event, color) => {
-  const el = event.target;
-  el.style.backgroundColor = color;
-};
+const navItems = [
+  ["/home", "Home"],
+  ["/research", "Research"],
+  ["/projects", "Projects"],
+  ["/publications", "Publications"],
+  ["/experience", "Experience"],
+  ["/education", "Education"],
+  ["/skill", "Skills"],
+];
 
-const onMouseOut = (event) => {
-  const el = event.target;
-  el.style.backgroundColor = "transparent";
-};
+const galleryItems = [
+  ["/moments", "Photo Gallery"],
+  ["/moments/icmmpe-2026", "ICMMPE 2026"],
+  ["/achievements", "Achievements"],
+  ["/catia-works", "CATIA Works"],
+];
 
 class Header extends Component {
   render() {
     const theme = this.props.theme;
-    const link = settings.isSplash ? "/splash" : "home";
+    const link = settings.isSplash ? "/splash" : "/home";
     return (
-      <Fade top duration={1000} distance="20px">
-        <div className="header-shell">
-          <header className="header">
-            <NavLink to={link} tag={Link} className="logo">
-              <img
-                className="logo-avatar"
-                src={require("../../assests/images/RM_PIASH.webp")}
-                alt="RIAD MAHAMUD PIASH"
-              />
-              <span className="logo-name" style={{ color: theme.text }}>
-                {greeting.logo_name}
-              </span>
-            </NavLink>
-            <input className="menu-btn" type="checkbox" id="menu-btn" />
-            <label className="menu-icon" htmlFor="menu-btn">
-              <span className="navicon"></span>
-            </label>
+      <div className="header-shell">
+        <header className="header">
+          <NavLink to={link} tag={Link} className="logo" aria-label="RIAD MAHAMUD PIASH home">
+            <img
+              className="logo-avatar"
+              src={require("../../assests/images/RM_PIASH.webp")}
+              alt=""
+            />
+            <span className="logo-name" style={{ color: theme.text }}>
+              {greeting.logo_name}
+            </span>
+          </NavLink>
+          <input className="menu-btn" type="checkbox" id="menu-btn" aria-label="Toggle navigation" />
+          <label className="menu-icon" htmlFor="menu-btn" aria-label="Toggle navigation menu">
+            <span className="navicon"></span>
+          </label>
+          <nav aria-label="Primary navigation">
             <ul className="menu" style={{ backgroundColor: theme.body }}>
-              <li>
-                <NavLink
-                  to="/home"
-                  tag={Link}
-                  activeStyle={{ fontWeight: "bold" }}
-                  style={{ color: theme.text }}
-                  onMouseEnter={(event) => onMouseEnter(event, theme.highlight)}
-                  onMouseOut={(event) => onMouseOut(event)}
-                >
-                  Home
-                </NavLink>
-              </li>
-              <li>
-                <NavLink
-                  to="/skill"
-                  tag={Link}
-                  activeStyle={{ fontWeight: "bold" }}
-                  style={{ color: theme.text }}
-                  onMouseEnter={(event) => onMouseEnter(event, theme.highlight)}
-                  onMouseOut={(event) => onMouseOut(event)}
-                >
-                  Skill
-                </NavLink>
-              </li>
-              <li>
-                <NavLink
-                  to="/education"
-                  tag={Link}
-                  activeStyle={{ fontWeight: "bold" }}
-                  style={{ color: theme.text }}
-                  onMouseEnter={(event) => onMouseEnter(event, theme.highlight)}
-                  onMouseOut={(event) => onMouseOut(event)}
-                >
-                  Education
-                </NavLink>
-              </li>
-              <li>
-                <NavLink
-                  to="/experience"
-                  tag={Link}
-                  activeStyle={{ fontWeight: "bold" }}
-                  style={{ color: theme.text }}
-                  onMouseEnter={(event) => onMouseEnter(event, theme.highlight)}
-                  onMouseOut={(event) => onMouseOut(event)}
-                >
-                  Experience
-                </NavLink>
-              </li>
-              <li>
-                <NavLink
-                  to="/projects"
-                  tag={Link}
-                  activeStyle={{ fontWeight: "bold" }}
-                  style={{ color: theme.text }}
-                  onMouseEnter={(event) => onMouseEnter(event, theme.highlight)}
-                  onMouseOut={(event) => onMouseOut(event)}
-                >
-                  Projects
-                </NavLink>
-              </li>
-              <li className="dropdown-nav">
-                <NavLink
-                  to="/publications"
-                  tag={Link}
-                  activeStyle={{ fontWeight: "bold" }}
-                  className="dropdown-trigger"
-                  style={{ color: theme.text }}
-                  onMouseEnter={(event) => onMouseEnter(event, theme.highlight)}
-                  onMouseOut={(event) => onMouseOut(event)}
-                >
-                  Publication <span className="dropdown-caret"></span>
-                </NavLink>
-                <div className="dropdown-menu">
-                  <NavLink to="/publications" tag={Link} style={{ color: theme.text }}>
-                    Research Papers
+              {navItems.map(([path, label]) => (
+                <li key={path}>
+                  <NavLink
+                    to={path}
+                    tag={Link}
+                    activeStyle={{ fontWeight: "bold" }}
+                    style={{ color: theme.text }}
+                  >
+                    {label}
                   </NavLink>
-                  <NavLink to="/projects" tag={Link} style={{ color: theme.text }}>
-                    Project Reports
-                  </NavLink>
-                </div>
-              </li>
+                </li>
+              ))}
               <li className="dropdown-nav">
                 <NavLink
                   to="/moments"
                   tag={Link}
-                  activeStyle={{ fontWeight: "bold" }}
                   className="dropdown-trigger"
+                  activeStyle={{ fontWeight: "bold" }}
                   style={{ color: theme.text }}
-                  onMouseEnter={(event) => onMouseEnter(event, theme.highlight)}
-                  onMouseOut={(event) => onMouseOut(event)}
                 >
-                  Moment <span className="dropdown-caret"></span>
+                  Gallery <span className="dropdown-caret" aria-hidden="true"></span>
                 </NavLink>
-                <div className="dropdown-menu">
-                  <NavLink to="/moments" tag={Link} style={{ color: theme.text }}>
-                    Photo Gallery
-                  </NavLink>
-                  <NavLink to="/moments/icmmpe-2026" tag={Link} style={{ color: theme.text }}>
-                    ICMMPE 2026
-                  </NavLink>
+                <div className="dropdown-menu" style={{ backgroundColor: theme.body }}>
+                  {galleryItems.map(([path, label]) => (
+                    <NavLink
+                      key={path}
+                      to={path}
+                      tag={Link}
+                      activeStyle={{ fontWeight: "bold" }}
+                      style={{ color: theme.text }}
+                    >
+                      {label}
+                    </NavLink>
+                  ))}
                 </div>
               </li>
               <li>
@@ -145,16 +85,14 @@ class Header extends Component {
                   tag={Link}
                   activeStyle={{ fontWeight: "bold" }}
                   style={{ color: theme.text }}
-                  onMouseEnter={(event) => onMouseEnter(event, theme.highlight)}
-                  onMouseOut={(event) => onMouseOut(event)}
                 >
-                  Contact Me
+                  Contact
                 </NavLink>
               </li>
             </ul>
-          </header>
-        </div>
-      </Fade>
+          </nav>
+        </header>
+      </div>
     );
   }
 }

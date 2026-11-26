@@ -5,8 +5,11 @@ import Skills from "../../containers/skills/Skills";
 import TopButton from "../../components/topButton/TopButton";
 
 class Home extends Component {
+  componentDidMount() {
+    document.title = "RIAD MAHAMUD PIASH | Battery Digital Twin Researcher";
+  }
+
   render() {
-    console.log(this.props.theme);
     return (
       <div>
         <Header theme={this.props.theme} />

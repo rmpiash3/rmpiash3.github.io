@@ -1,14 +1,16 @@
 import React, { Component } from "react";
 import Header from "../../components/header/Header";
-import Greeting from "../../containers/greeting/Greeting";
 import StackProgress from "../../containers/skillProgress/skillProgress";
 import SkillLanguage from "../../containers/skillLanguage/skillLanguage";
 import SkillTools from "../../containers/skillTools/skillTools";
-import Footer from "../../components/footer/Footer";
 import TopButton from "../../components/topButton/TopButton";
 import "./skillTree.css";
 
 class SkillTree extends Component {
+  componentDidMount() {
+    document.title = "Skills | RIAD MAHAMUD PIASH";
+  }
+
   render() {
     console.log(this.props.theme);
     return (

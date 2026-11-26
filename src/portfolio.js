@@ -9,9 +9,16 @@ const settings = {
 const greeting = {
   title: "RIAD MAHAMUD PIASH",
   logo_name: "RM PIASH",
-  nickname: "Mechanical Engineer",
+  nickname: "Battery Digital Twin & Electro-Thermal Safety Researcher",
   subTitle:
-    "Mechanical Engineer focused on Digital Twin systems, intelligent robotics, physics-based modeling, battery thermal estimation, and AI-enabled autonomous systems.",
+    "I develop physics-informed battery models that connect experiments, state estimation, uncertainty-aware risk prediction, and adaptive safety control. I am preparing for a fully funded PhD in the USA or Germany beginning in 2027.",
+  focusAreas: [
+    "Battery Digital Twin",
+    "Electro-Thermal Safety",
+    "EKF / MHE",
+    "Risk Prediction",
+    "Adaptive Derating",
+  ],
   resumeLink: "https://rmpiash3.github.io/CV_of_RIAD_MAHAMUD_PIASH.pdf",
   portfolio_repository: "https://github.com/rmpiash3",
 };
@@ -19,24 +26,35 @@ const greeting = {
 const socialMediaLinks = [
   {
     name: "Github",
+    label: "GitHub",
     link: "https://github.com/rmpiash3",
     fontAwesomeIcon: "fa-github",
     backgroundColor: "#181717",
   },
   {
     name: "LinkedIn",
+    label: "LinkedIn",
     link: "https://www.linkedin.com/in/rmpiash4",
     fontAwesomeIcon: "fa-linkedin-in",
     backgroundColor: "#0077B5",
   },
   {
+    name: "ResearchGate",
+    label: "ResearchGate",
+    link: "https://www.researchgate.net/profile/Riad-Piash/research",
+    fontAwesomeIcon: "fa-researchgate",
+    backgroundColor: "#00CCBB",
+  },
+  {
     name: "Facebook",
+    label: "Facebook",
     link: "https://www.facebook.com/rmpiash3/",
     fontAwesomeIcon: "fa-facebook-f",
     backgroundColor: "#1877F2",
   },
   {
     name: "Gmail",
+    label: "Email",
     link: "mailto:riadmahamudpiash@gmail.com",
     fontAwesomePrefix: "fas",
     fontAwesomeIcon: "fa-envelope",
@@ -47,12 +65,15 @@ const socialMediaLinks = [
 const skills = {
   data: [
     {
-      title: "Digital Twin & Physics-Based Modeling",
+      title: "Physics-Based Battery Digital Twin Modeling",
+      category: "Core PhD Direction",
+      summary:
+        "Electro-thermal battery modeling, state estimation, and AI-assisted monitoring for safer Li-ion energy-storage systems.",
       fileName: "DataScienceImg",
       skills: [
-        "- Building physics-based system models for real-time engineering insight.",
-        "- Working with Extended Kalman Filter based state estimation for battery thermal systems.",
-        "- Connecting MATLAB modeling, simulation, and AI workflows for intelligent monitoring.",
+        "Build interpretable electro-thermal models for Li-ion battery behavior, safety limits, and real-time monitoring.",
+        "Use EKF/MHE-style state estimation to infer internal thermal and electrical states from measurable signals.",
+        "Connect MATLAB/Simulink, Python, and AI workflows for validation, uncertainty-aware risk prediction, and BMS decision support.",
       ],
       softwareSkills: [
         {
@@ -71,19 +92,22 @@ const skills = {
           style: { color: "#EE4C2C" },
         },
         {
-          skillName: "YOLO",
-          fontAwesomeClassname: "mdi:crosshairs-gps",
+          skillName: "State Estimation",
+          fontAwesomeClassname: "mdi:chart-bell-curve",
           style: { color: "#16A34A" },
         },
       ],
     },
     {
-      title: "Robotics & Autonomous Systems",
+      title: "AI-Enabled Robotics & Autonomous Systems",
+      category: "Applied Intelligent Systems",
+      summary:
+        "Concept-to-prototype robotics work combining sensing, navigation, mechanical design, and AI decision logic.",
       fileName: "AndroidImg",
       skills: [
-        "- Developing concepts for autonomous waste collection, obstacle avoidance, and return-to-base operation.",
-        "- Designing agri-robot systems for disease detection and self-remedy workflows.",
-        "- Combining sensing, mechanical design, and AI logic for practical assistive robots.",
+        "Develop autonomous-system concepts for detection, navigation, obstacle avoidance, and return-to-base behavior.",
+        "Apply computer vision and YOLO-based logic to agricultural, waste-management, and assistive robotics concepts.",
+        "Combine sensing, mechanical design, control logic, and AI decision-making into practical engineering prototypes.",
       ],
       softwareSkills: [
         {
@@ -109,12 +133,15 @@ const skills = {
       ],
     },
     {
-      title: "Mechanical Design & Simulation",
+      title: "Engineering Design, Simulation & Technical Communication",
+      category: "Mechanical Foundation",
+      summary:
+        "A strong mechanical engineering base for modeling physical systems, interpreting simulation outputs, and communicating research clearly.",
       fileName: "DesignImg",
       skills: [
-        "- Modeling mechanical systems with CATIA V5, SolidWorks, and AutoCAD.",
-        "- Using ANSYS CFD and engineering simulation to understand fluid and thermal behavior.",
-        "- Preparing research-grade reports and technical documentation with LaTeX and MS Office.",
+        "Model mechanical systems and assemblies using CATIA V5, SolidWorks, and AutoCAD.",
+        "Use ANSYS CFD and engineering simulation to study thermal-fluid behavior, design constraints, and safety-relevant response.",
+        "Prepare research-grade reports, figures, presentations, and documentation using LaTeX, OriginLab, and MS Office.",
       ],
       softwareSkills: [
         {
@@ -152,19 +179,23 @@ const techStack = {
   experience: [
     {
       Stack: "Digital Twin & State Estimation",
-      progressPercentage: "86%",
+      level: "Core research",
+      evidence: "Electro-thermal battery models, EKF/MHE workflows, and online internal-state estimation.",
     },
     {
       Stack: "Mechanical Modeling & Simulation",
-      progressPercentage: "88%",
+      level: "Applied",
+      evidence: "Thermal-fluid simulation, CAD, reduced-order modeling, and engineering validation.",
     },
     {
       Stack: "Robotics & Autonomous Systems",
-      progressPercentage: "82%",
+      level: "Project experience",
+      evidence: "YOLO-enabled detection, assistive robotics, obstacle avoidance, and mechanical prototyping.",
     },
     {
       Stack: "Research & Technical Writing",
-      progressPercentage: "90%",
+      level: "Active",
+      evidence: "Manuscript preparation, reproducible reporting, literature synthesis, and conference communication.",
     },
   ],
 };
@@ -175,23 +206,28 @@ const sLanguage = {
   experience: [
     {
       Stack: "MATLAB",
-      progressPercentage: "88%",
+      level: "Primary",
+      evidence: "Modeling, estimation, control, and engineering analysis",
     },
     {
       Stack: "Python",
-      progressPercentage: "82%",
+      level: "Primary",
+      evidence: "Scientific computing, automation, and data workflows",
     },
     {
       Stack: "PyTorch",
-      progressPercentage: "72%",
+      level: "Applied",
+      evidence: "Deep-learning and computer-vision experiments",
     },
     {
       Stack: "YOLO",
-      progressPercentage: "75%",
+      level: "Project use",
+      evidence: "Detection and classification prototypes",
     },
     {
       Stack: "LaTeX",
-      progressPercentage: "78%",
+      level: "Applied",
+      evidence: "Academic manuscripts and technical documents",
     },
   ],
 };
@@ -203,6 +239,7 @@ const tools = {
     {
       Stack: "CATIA V5",
       progressPercentage: "84%",
+      level: "Project portfolio",
       workTypes: [
         {
           title: "Design Images",
@@ -515,6 +552,7 @@ const tools = {
     {
       Stack: "SolidWorks",
       progressPercentage: "82%",
+      level: "Applied",
       workTypes: [
         {
           title: "Part Models",
@@ -536,6 +574,7 @@ const tools = {
     {
       Stack: "AutoCAD",
       progressPercentage: "80%",
+      level: "Applied",
       workTypes: [
         {
           title: "2D Drawings",
@@ -557,6 +596,7 @@ const tools = {
     {
       Stack: "ANSYS CFD",
       progressPercentage: "78%",
+      level: "Thermal-fluid simulation",
       workTypes: [
         {
           title: "Simulation Video",
@@ -578,6 +618,7 @@ const tools = {
     {
       Stack: "MATLAB / Simulink",
       progressPercentage: "86%",
+      level: "Research workflow",
       workTypes: [
         {
           title: "MATLAB Code",
@@ -599,6 +640,7 @@ const tools = {
     {
       Stack: "MS Office",
       progressPercentage: "88%",
+      level: "Technical communication",
       workTypes: [
         {
           title: "Reports",
@@ -629,31 +671,114 @@ const degrees = {
   degrees: [
     {
       title: "Dhaka University of Engineering and Technology (DUET)",
+      level: "Graduate Research",
+      subtitle: "Master of Science (M.Sc.) in Mechanical Engineering - Battery Digital Twin Research",
+      logo_path: "duet_logo.png",
+      alt_name: "DUET",
+      duration: "Expected completion: Mar-Apr 2027",
+      cgpa: "3.92 / 4.00",
+      resultLabel: "Current CGPA",
+      tags: [
+        "Battery Digital Twin",
+        "Electro-Thermal Safety",
+        "EKF / MHE",
+        "BMS",
+      ],
+      descriptions: [
+        "Research direction: DFT-informed experimental electro-thermal battery digital twin for Li-ion battery systems.",
+        "Working on thermal state estimation, uncertainty-aware risk prediction, adaptive derating, and BMS safety logic.",
+        "Current RA work connects tidal-lagoon renewable generation with Li-ion BESS safety and electro-thermal monitoring.",
+        "Positioning this M.Sc. pathway for fully funded PhD applications in the USA and Germany for 2027 entry.",
+      ],
+      website_link: "https://duet.ac.bd/",
+    },
+    {
+      title: "Dhaka University of Engineering and Technology (DUET)",
+      level: "Undergraduate Engineering",
       subtitle: "Bachelor of Science (B.Sc.) in Mechanical Engineering",
       logo_path: "duet_logo.png",
       alt_name: "DUET",
       duration: "Oct 2021 - Oct 2025",
       cgpa: "3.34 / 4.00",
+      resultLabel: "CGPA",
+      tags: [
+        "Thermal Systems",
+        "Fluid Mechanics",
+        "Machine Design",
+        "Robotics",
+      ],
       descriptions: [
-        "- Focused on mechanical engineering fundamentals, thermal systems, fluid mechanics, design, and intelligent systems.",
-        "- Built research interest around digital twin systems, battery thermal modeling, computational materials, and AI for autonomous systems.",
-        "- Active in robotics, engineering society, language club, and student welfare association leadership.",
+        "Built the core mechanical base: thermodynamics, fluid mechanics, heat transfer, machine design, CAD, and simulation.",
+        "Developed research interest in digital twin systems, battery thermal modeling, computational materials, and AI-enabled engineering.",
+        "Worked across robotics, engineering society, English language club, and student welfare leadership activities.",
       ],
       website_link: "https://duet.ac.bd/",
     },
     {
       title: "BCMC College of Engineering & Technology",
+      level: "Technical Foundation",
       subtitle: "Diploma in Marine Technology",
       logo_path: "bcmc_logo.png",
       alt_name: "BCMC College of Engineering & Technology",
       duration: "July 2016 - Feb 2021",
       cgpa: "3.86 / 4.00",
+      resultLabel: "CGPA",
+      tags: [
+        "Marine Engines",
+        "Maintenance",
+        "Engineering Drawing",
+        "Practical Training",
+      ],
       descriptions: [
-        "- Achieved Merit Position 2 out of 70 students.",
-        "- Built a strong foundation in marine technology, engine systems, maintenance, and engineering drawing.",
-        "- Completed practical training in IC engine overhauling and marine engine overhauling.",
+        "Achieved Merit Position 2 out of 70 students.",
+        "Built a hands-on base in marine technology, engine systems, maintenance, workshop practice, and engineering drawing.",
+        "Completed practical training in IC engine overhauling and marine engine overhauling.",
       ],
       website_link: "https://www.bcmc.edu.bd/",
+    },
+  ],
+};
+
+const achievementSection = {
+  title: "Achievements & Visual Highlights",
+  subtitle:
+    "Selected conference moments, certificates, recognition, and engineering portfolio evidence that support my PhD-focused research profile.",
+  achivementsCards: [
+    {
+      title: "ICMMPE 2026 Conference Publication",
+      subtitle:
+        "Paper presentation, certificate receiving, conference sessions, and academic networking moments.",
+      image: require("./assests/images/moments/icmmpe2026/icmmpe-2026-stage.webp"),
+      footerLink: [
+        {
+          name: "View story",
+          url: "https://rmpiash3.github.io/#/moments/icmmpe-2026",
+        },
+      ],
+    },
+    {
+      title: "Awards, Certificates & Recognition",
+      subtitle:
+        "A curated place for gift receiving, certificates, training milestones, and formal academic recognition.",
+      image: require("./assests/images/moments/icmmpe2026/icmmpe-2026-certificate.webp"),
+      footerLink: [
+        {
+          name: "View gallery",
+          url: "https://rmpiash3.github.io/#/moments",
+        },
+      ],
+    },
+    {
+      title: "Engineering Design Portfolio",
+      subtitle:
+        "CATIA V5 and mechanical design evidence with rendered assemblies, source packages, and simulation previews.",
+      image: "/catia-works/engine-assembly-simulation/image-1.webp",
+      footerLink: [
+        {
+          name: "View CATIA works",
+          url: "https://rmpiash3.github.io/#/catia-works",
+        },
+      ],
     },
   ],
 };
@@ -747,7 +872,7 @@ const certifications = {
 // Experience Page
 const experience = {
   title: "Experience",
-  subtitle: "Teaching, Mentoring, Training and Leadership",
+  subtitle: "Research, Teaching, Engineering Practice and Leadership",
   description:
     "Mechanical engineer with active research, teaching, mentoring, robotics leadership, and hands-on training experience across tidal energy systems, CAD, programming, thermodynamics, fluid mechanics, vehicle maintenance, PLC, and engine systems.",
   header_image_path: "experience.svg",
@@ -764,11 +889,11 @@ const experience = {
           duration: "May 2026 - Present",
           location: "Gazipur, Dhaka, Bangladesh (On-site)",
           description:
-            "Working as a Research Assistant on the project Sustainable Electricity Generation from Tidal Lagoons at Dhaka University of Engineering & Technology, Gazipur. The project focuses on low-head tidal energy harvesting, water storage through tidal lagoon systems, and power generation using an Archimedes Screw Turbine.",
+            "Research Assistant on Sustainable Electricity Generation from Tidal Lagoons in Coastal Bangladesh: A Demonstration toward Climate-Resilient Infrastructure. My focused contribution is lithium-ion battery energy-storage safety for the electricity generated by the tidal-lagoon system.",
           features: [
-            "- Developing project concepts and hydraulic design analysis.",
-            "- Planning turbine geometry and CAD modeling workflows.",
-            "- Preparing performance estimation and technical documentation.",
+            "- Developing electro-thermal monitoring and state-estimation concepts for the Li-ion BESS.",
+            "- Studying risk prediction under variable renewable-energy charging and operating conditions.",
+            "- Preparing safety limits, adaptive derating concepts, modeling workflows, and technical documentation.",
           ],
           color: "#0F766E",
         },
@@ -886,23 +1011,23 @@ const experience = {
 const projectsHeader = {
   title: "Projects",
   description:
-    "A selection of robotics, autonomous systems, digital-twin, and AI projects from competitions, university work, and ongoing research. These projects connect mechanical engineering with intelligent sensing, modeling, and real-world system behavior.",
+    "Research and engineering work presented by problem, role, methods, and current outcome. Battery digital twin and energy-storage safety projects are featured first, followed by robotics, AI, and mechanical design work.",
   avatar_image_path: "projects_image.svg",
 };
 
 // Contact Page
 const contactPageData = {
   contactSection: {
-    title: "Contact Me",
+    title: "Research Contact",
     profile_image_path: "RM_PIASH.webp",
     description:
-      "I am open to research collaboration, robotics and digital twin projects, teaching or mentoring opportunities, and engineering roles related to intelligent systems, simulation, and mechanical design.",
+      "I am seeking fully funded PhD opportunities for 2027 and welcome research collaboration in battery digital twins, BMS, electro-thermal safety, physics-informed estimation, uncertainty-aware prediction, and adaptive control.",
   },
   blogSection: {
-    title: "Research Focus",
+    title: "PhD & Research Collaboration",
     subtitle:
-      "My current interests include digital twin systems, physics-based modeling, AI for autonomous systems, battery thermal modeling, computational materials, and MATLAB-based modeling.",
-    link: "https://rmpiash3.github.io/#/projects",
+      "For a concise view of my fixed research direction, methods, current RA application, and target PhD themes, visit the dedicated research page.",
+    link: "https://rmpiash3.github.io/#/research",
     avatar_image_path: "blogs_image.svg",
   },
   addressSection: {
@@ -932,6 +1057,7 @@ export {
   tools,
   competitiveSites,
   degrees,
+  achievementSection,
   certifications,
   experience,
   projectsHeader,

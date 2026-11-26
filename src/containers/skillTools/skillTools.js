@@ -8,17 +8,11 @@ function ToolBar({ items }) {
   return (
     <div className="tool-bar">
       {items.map((exp) => {
-        const progressStyle = {
-          width: exp.progressPercentage,
-        };
         return (
           <div className="tool" key={exp.Stack}>
             <div className="tool-title-row">
               <p>{exp.Stack}</p>
-              <span>{exp.progressPercentage}</span>
-            </div>
-            <div className="tool-meter" aria-label={`${exp.Stack} ${exp.progressPercentage}`}>
-              <span style={progressStyle}></span>
+              <span>{exp.level}</span>
             </div>
           </div>
         );
@@ -109,8 +103,8 @@ function ToolWorkShowcase() {
   return (
     <div className="tool-work-showcase">
       <div className="tool-work-heading">
-        <p>Work Showcase Slots</p>
-        <h2>Open a work type to explore design files, images, videos, reports, and GitHub source folders.</h2>
+        <p>Evidence & artifacts</p>
+        <h2>Explore available design files, images, videos, reports, and source packages.</h2>
       </div>
       <div className="tool-work-grid">
         {tools.experience.map((tool) => {
@@ -121,7 +115,7 @@ function ToolWorkShowcase() {
             >
               <div className="tool-work-card-header">
                 <h3>{tool.Stack}</h3>
-                <span>{tool.progressPercentage}</span>
+                <span>{tool.level}</span>
               </div>
               <ToolWorkLinks tool={tool} />
             </div>
@@ -140,7 +134,7 @@ export default function SkillTools() {
     return (
       <Fade bottom duration={2000} distance="40px">
         <div className="tool-heading">
-          <h1>Development Tools</h1>
+          <h1>Engineering & Research Tools</h1>
         </div>
         <div className="tool-container">
           <Fade left duration={1500}>

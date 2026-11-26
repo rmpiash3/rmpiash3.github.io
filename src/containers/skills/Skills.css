@@ -1,16 +1,17 @@
 .skills-main-div {
   display: grid;
-  grid-template-columns: minmax(360px, 1.08fr) minmax(460px, 0.92fr);
-  align-items: start;
-  column-gap: 58px;
+  grid-template-columns: minmax(390px, 1.02fr) minmax(460px, 0.98fr);
+  align-items: stretch;
+  column-gap: 54px;
   overflow: hidden;
   background: rgba(255, 255, 255, 0.72);
   border: 1px solid rgba(42, 157, 143, 0.16);
   border-radius: 8px;
   box-shadow: 0 18px 45px rgba(220, 38, 38, 0.1);
-  padding: 34px 44px 38px 58px;
+  padding: 30px 44px 34px 58px;
   margin-bottom: 34px;
   position: relative;
+  min-height: 560px;
 }
 
 .skills-main-div::before {
@@ -43,17 +44,58 @@
   margin-bottom: 34px;
 }
 
-.skills-text {
+.skills-header-subtitle {
+  max-width: 920px;
+  margin: -18px auto 38px;
+  font-family: "Google Sans Regular";
   font-size: 20px;
-  line-height: 1.45;
+  line-height: 1.55;
+  text-align: center;
+}
+
+.skills-category {
+  display: inline-block;
+  margin: 0 0 14px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  background: rgba(220, 38, 38, 0.08);
+  color: #dc2626;
+  font-family: "Google Sans Medium";
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.skills-summary {
+  font-size: 19px;
+  line-height: 1.5;
+  margin: -12px 0 18px;
+}
+
+.skills-text {
+  font-size: 19px;
+  line-height: 1.55;
   text-align: justify;
   text-align-last: left;
   text-justify: inter-word;
-  padding-left: 18px;
-  text-indent: -12px;
-  margin: 18px 0;
+  padding-left: 28px;
+  margin: 16px 0;
   width: 100%;
   hyphens: auto;
+  position: relative;
+  list-style: none;
+}
+
+.skills-text::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0.72em;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #dc2626, #f97316);
+  box-shadow: 0 0 0 5px rgba(249, 115, 22, 0.12);
 }
 
 .skills-text-div {
@@ -62,6 +104,9 @@
   max-width: 740px;
   min-width: 0;
   padding-right: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .skills-main-div > * {
@@ -72,22 +117,34 @@
 .skills-image-div {
   align-self: stretch;
   display: flex;
-  align-items: flex-start;
-  justify-content: stretch;
+  align-items: stretch;
+  justify-content: center;
+  min-height: 100%;
+  overflow: hidden;
+  border-radius: 6px;
+  background: linear-gradient(
+    135deg,
+    rgba(249, 250, 251, 0.92),
+    rgba(239, 246, 255, 0.72)
+  );
 }
 
 .skills-image-div > * {
   max-width: 100%;
-  height: auto;
+  height: 100%;
   margin-top: 0;
 }
 
 .skill-illustration {
   display: block;
   width: 100%;
+  height: 100%;
+  min-height: 500px;
   max-width: 640px;
   margin-left: 0;
   margin-right: 0;
+  object-fit: cover;
+  object-position: center center;
   filter: drop-shadow(0 18px 22px rgba(31, 41, 55, 0.12));
 }
 
@@ -102,6 +159,8 @@
 
 .skills-copy-list {
   width: 100%;
+  padding-left: 0;
+  margin: 10px 0 0;
 }
 
 /* Media Query */
@@ -111,6 +170,9 @@
   }
   .skills-header {
     font-size: 50px;
+  }
+  .skills-main-div {
+    min-height: 520px;
   }
   /* .skills-image-div > img {
     margin-top: 0px;
@@ -124,6 +186,11 @@
   .skills-header {
     font-size: 30px;
   }
+  .skills-header-subtitle {
+    font-size: 16px;
+    margin: -10px auto 26px;
+    padding: 0 14px;
+  }
   .greeting-text-p {
     font-size: 16px;
     line-height: normal;
@@ -132,19 +199,29 @@
     flex-direction: column;
     display: flex;
     padding: 24px 18px;
+    min-height: auto;
   }
   .skills-text-div {
     margin-left: 0px;
     margin: 20px;
     max-width: none;
     padding-right: 0;
+    justify-content: flex-start;
   }
   .skills-text {
     font-size: 16px;
     text-align: justify;
     text-align-last: left;
-    padding-left: 16px;
-    text-indent: -10px;
+    padding-left: 24px;
+  }
+  .skills-summary {
+    font-size: 16px;
+    text-align: center;
+  }
+  .skills-category {
+    display: table;
+    margin-left: auto;
+    margin-right: auto;
   }
   .skills-text-subtitle {
     font-size: 16px;
@@ -153,8 +230,16 @@
   .skills-image-div {
     /* display: none; */
     order: 2;
+    min-height: auto;
+    background: transparent;
   }
   .skills-image-div > * {
+    height: auto;
     margin-top: 0px;
+  }
+  .skill-illustration {
+    height: auto;
+    min-height: 0;
+    object-fit: contain;
   }
 }

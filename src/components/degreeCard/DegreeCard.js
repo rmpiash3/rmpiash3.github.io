@@ -1,6 +1,6 @@
 import React, { Component } from "react";
 import "./DegreeCard.css";
-import { Fade, Flip } from "react-reveal";
+import { Fade } from "react-reveal";
 
 class DegreeCard extends Component {
   render() {
@@ -8,14 +8,8 @@ class DegreeCard extends Component {
     const theme = this.props.theme;
     return (
       <div className="degree-card">
-        <Flip left duration={2000}>
-          <div
-            className="card-img"
-            style={{
-              border: `1px solid ${theme.shadow}`,
-              boxShadow: `5px 5px 5px ${theme.shadow}`,
-            }}
-          >
+        <Fade left duration={1400} distance="24px">
+          <div className="card-img" style={{ borderColor: theme.shadow }}>
             <img
               style={{
                 maxWidth: `82%`,
@@ -26,25 +20,18 @@ class DegreeCard extends Component {
               alt={degree.alt_name}
             />
           </div>
-        </Flip>
-        <Fade right duration={2000} distance="40px">
+        </Fade>
+        <Fade right duration={1400} distance="28px">
           <div
             className="card-body"
             style={{
-              borderBottom: `1px solid ${theme.shadow}`,
-              borderLeft: `1px solid ${theme.shadow}`,
-              borderRight: `1px solid ${theme.shadow}`,
-              borderRadius: `7px`,
-              width: `90%`,
-              margin: `10px`,
-              boxShadow: `5px 5px 5px ${theme.shadow}`,
+              border: `1px solid ${theme.shadow}`,
+              color: theme.text,
             }}
           >
-            <div
-              className="body-header"
-              style={{ backgroundColor: theme.headerColor }}
-            >
+            <div className="body-header">
               <div className="body-header-title">
+                <p className="degree-level">{degree.level}</p>
                 <h2 className="card-title" style={{ color: theme.text }}>
                   {degree.title}
                 </h2>
@@ -56,13 +43,22 @@ class DegreeCard extends Component {
                 <h3 className="duration ml-auto" style={{ color: theme.text }}>
                   {degree.duration}
                 </h3>
-                <h3 className="cgpa ml-auto">CGPA {degree.cgpa}</h3>
+                <h3 className="cgpa ml-auto">
+                  {degree.resultLabel || "CGPA"} {degree.cgpa}
+                </h3>
               </div>
             </div>
-            <div classname="body-content">
+            {degree.tags && (
+              <div className="degree-tags">
+                {degree.tags.map((tag) => {
+                  return <span key={tag}>{tag}</span>;
+                })}
+              </div>
+            )}
+            <div className="body-content">
               {degree.descriptions.map((sentence) => {
                 return (
-                  <p className="content-list" style={{ color: theme.text }}>
+                  <p className="content-list" style={{ color: theme.text }} key={sentence}>
                     {sentence}
                   </p>
                 );
@@ -72,10 +68,7 @@ class DegreeCard extends Component {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <div
-                  className="visit-btn"
-                  style={{ backgroundColor: theme.headerColor }}
-                >
+                <div className="visit-btn">
                   <p className="btn" style={{ color: theme.text }}>
                     Visit Website
                   </p>

@@ -29,6 +29,45 @@
   color: #868e96;
 }
 
+/* Shared readable paragraph alignment for long-form portfolio copy. */
+body .greeting-text-p,
+body .skills-header-subtitle,
+body .skills-summary,
+body .card-subtitle,
+body .content-list,
+body .capability-card p,
+body .language-capability p,
+body .tool-work-link small,
+body .repo-description,
+body .repo-evidence dd,
+body .project-card-description,
+body .projects-header-detail-text,
+body .publications-hero p,
+body .publication-card p,
+body .publication-integrity p,
+body .research-lead,
+body .research-pillar p,
+body .research-application p:not(.research-kicker),
+body .research-cta p:not(.research-kicker),
+body .method-item,
+body .moments-hero p,
+body .moment-collection-copy p,
+body .moment-card p,
+body .moment-summary,
+body .moment-paper small,
+body .moment-lightbox-caption p,
+body .catia-hero p,
+body .catia-card-copy p,
+body .experience-card-description,
+body .experience-card-feature,
+body .blog-card-subtitle,
+body .talk-card-subtitle {
+  text-align: justify;
+  text-align-last: left;
+  text-justify: inter-word;
+  hyphens: auto;
+}
+
 /* Animations */
 @keyframes fade_down {
   0% {
