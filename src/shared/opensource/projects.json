@@ -1,6 +1,27 @@
 {
   "data": [
     {
+      "id": "riad-project-materials-screening-studio",
+      "name": "Materials Screening Studio — ML-Accelerated DFT Pre-Screening",
+      "url": "https://github.com/rmpiash3/MaterialsScreeningStudio",
+      "description": "Windows desktop software that screens crystal structures for dynamic, thermal, mechanical and thermodynamic stability in minutes with universal ML potentials, auto-stabilizes unstable structures and prepares CASTEP DFT inputs.",
+      "status": "Software release v3.0",
+      "role": "Developer and computational materials scientist",
+      "methods": "Python • MACE / CHGNet • phonopy • ASE • pymatgen • Materials Project API",
+      "outcome": "Installable application with phonon, ML-MD, elastic-tensor and E_hull screening, soft-mode auto-stabilization and CASTEP export.",
+      "featured": true,
+      "languages": [
+        {
+          "name": "Machine-Learning Potentials",
+          "iconifyClass": "mdi:atom-variant"
+        },
+        {
+          "name": "Python",
+          "iconifyClass": "logos:python"
+        }
+      ]
+    },
+    {
       "id": "riad-project-trustworthy-few-shot-battery-screening",
       "name": "Trustworthy Few-Shot Pulse Diagnostics for Second-Life Lithium-Ion Batteries",
       "url": "https://github.com/rmpiash3/trustworthy-few-shot-battery-screening",
